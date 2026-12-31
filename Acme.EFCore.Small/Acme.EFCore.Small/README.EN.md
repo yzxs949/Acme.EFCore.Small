@@ -1,14 +1,14 @@
-# Acme.EFCore.Small
+# Acme.EFCore
 
 [🇨🇳 中文](./README.md) | [🇬🇧 English](./README.EN.md)
 
-![Version](https://img.shields.io/badge/version-v2.0.0.9-blue.svg)
+![Version](https://img.shields.io/badge/version-v4.0.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![EFCore](https://img.shields.io/badge/EFCore-2.0+-orange.svg)
 ![.NET](https://img.shields.io/badge/.NET-3.1%20%7C%205%20%7C%206%20%7C%207%20%7C%208%20%7C%209%20%7C%2010%20%7C%2011-9cf.svg)
-[![Docs](https://img.shields.io/badge/docs-axxiu.cn-3b6ef5.svg)](https://www.axxiu.cn/project/uWMywKoP)
+[![Docs](https://img.shields.io/badge/docs-axxiu.cn-3b6ef5.svg)](https://www.axxiu.cn/project/uWMywKoP/)
 
-`Version v2.0.0.9`  `License MIT`  `EFCore 2.0+`  `.NET 3.1/5/6/7/8/9/10/11`
+`Version v4.0.0.0`  `License MIT`  `EFCore 2.0+`  `.NET 3.1/5/6/7/8/9/10/11`
 
 A lightweight Entity Framework Core general-purpose library that provides ready-to-use data access capabilities such as the Repository pattern, Unit of Work, pagination, and dynamic sorting.
 
@@ -18,7 +18,7 @@ A lightweight Entity Framework Core general-purpose library that provides ready-
 
 - [1. Project Overview](#1-project-overview)
 - [2. Getting Started](#2-getting-started)
-  - [2.1 Install Acme.EFCore.Small](#21-install-acmeefcoresmall)
+  - [2.1 Install Acme.EFCore](#21-install-acmeefcore)
   - [2.2 Install the corresponding database package](#22-install-the-corresponding-database-package)
   - [2.3 Create database context class](#23-create-database-context-class)
   - [2.4 Configure connection string](#24-configure-connection-string)
@@ -47,20 +47,19 @@ A lightweight Entity Framework Core general-purpose library that provides ready-
 
 ## 1. Project Overview
 
-Acme.EFCore.Small is a lightweight Entity Framework Core general-purpose library designed to interact with databases using Entity Framework Core (EFCore). It serves as the fundamental component for handling various database operations.
+Acme.EFCore is a lightweight Entity Framework Core general-purpose library designed to interact with databases using Entity Framework Core (EFCore). It serves as the fundamental component for handling various database operations.
 
 | Item | Detail |
 | :--- | :--- |
-| **Version** | v2.0.0.9 |
+| **Version** | v4.0.0.0 |
 | **Author** | yzxs |
 | **Description** | Lightweight EFCore operation library |
 | **License** | MIT |
 
-**Release Notes (v2.0.0.9)**:
+**Release Notes (v4.0.0.0)**:
 
-- Upgraded `Microsoft.EntityFrameworkCore` package versions: net8 from 8.0.33 to 8.0.34, net9 from 9.0.22 to 9.0.23, net10.0 from 10.0.14 to 10.0.15.
-- Added the net11.0 target framework, using `Microsoft.EntityFrameworkCore` 11.0.0.
-- Updated the Chinese & English README documents and the test report to 2.0.0.9.
+- Upgraded `Microsoft.EntityFrameworkCore` package versions: net10.0 from 10.0.15 to 10.0.16, net11.0 from 11.0.0 to 11.0.1.
+- Updated the Chinese & English README documents and the test report to 4.0.0.0.
 
 **Core Features**:
 
@@ -77,11 +76,11 @@ Acme.EFCore.Small is a lightweight Entity Framework Core general-purpose library
 
 ## 2. Getting Started
 
-### 2.1 Install Acme.EFCore.Small
+### 2.1 Install Acme.EFCore
 
-Create Project → Click on References → Right click → Manage NuGet Packages → Search `Acme.EFCore.Small` and select version 2.0.0.9 or above. Install the appropriate version for your .NET framework.
+Create Project → Click on References → Right click → Manage NuGet Packages → Search `Acme.EFCore` and select version 4.0.0.0 or above. Install the appropriate version for your .NET framework.
 
-> Note: the NuGet package name is **`Acme.EFCore.Small`** (mind the spelling, it is not "AddRepositories").
+> Note: the NuGet package name is **`Acme.EFCore`** (mind the spelling, it is not "AddRepositories").
 
 ### 2.2 Install the corresponding database package
 
@@ -1072,11 +1071,11 @@ public class OrderService
 
 | Item | Detail |
 | :--- | :--- |
-| **Package ID** | Acme.EFCore.Small |
+| **Package ID** | Acme.EFCore |
 | **Authors** | yzxs |
 | **Description** | Lightweight EFCore operation library |
-| **Documentation** | <https://www.axxiu.cn/project/uWMywKoP> |
-| **NuGet Package** | <https://www.nuget.org/packages/Acme.EFCore.Small/2.0.0.9#readme-body-tab> |
+| **Documentation** | <https://www.axxiu.cn/project/uWMywKoP/> |
+| **NuGet Package** | <https://www.nuget.org/packages/Acme.EFCore/4.0.0.0#readme-body-tab> |
 | **Gitee** | <https://gitee.com/yzxs949/acme.-efcore.-small/tree/%E6%A0%87%E5%87%86%E7%89%88/> |
 | **GitHub** | <https://github.com/yzxs949/Acme.EFCore.Small> |
 | **Copyright** | yzxs |
@@ -1123,7 +1122,7 @@ Contributions are welcome! Feel free to submit an Issue or Pull Request to help 
 For any questions or suggestions, please contact the author.
 
 - **Email**: yzxs949@163.com
-- **NuGet**: https://www.nuget.org/packages/Acme.EFCore.Small/
+- **NuGet**: https://www.nuget.org/packages/Acme.EFCore/
 - **Gitee**: <https://gitee.com/yzxs949/acme.-efcore.-small/tree/%E6%A0%87%E5%87%86%E7%89%88/>
 - **GitHub**: <https://github.com/yzxs949/Acme.EFCore.Small>
 
